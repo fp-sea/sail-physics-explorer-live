@@ -1,0 +1,1 @@
+import{oa as e,ra as t}from"./index-EszRCJZ0.js";var n=e(t(),1);function r(e=640){let t=n.useRef(null),[r,i]=n.useState(e);return n.useEffect(()=>{let e=t.current;if(!e||typeof ResizeObserver>`u`)return;let n=new ResizeObserver(([e])=>{let t=Math.floor(e.contentRect.width);t>0&&i(t)});return n.observe(e),()=>n.disconnect()},[]),[t,r]}export{r as t};

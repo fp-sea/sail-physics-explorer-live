@@ -1,0 +1,1 @@
+var e=Math.PI/180;function t(e,t,n){let r=t*e,i=(e*e/4+r*r)/(2*r);return{radius:i,pull:n*i}}var n=(e,t)=>e+t;function r(t,n){return Math.max(0,Math.sin((n-t)*e)/Math.sin(t*e))}function i(e){return{area:e**2,weight:e**3,heeling:e**3,righting:e**4,hullSpeed:Math.sqrt(e),windForHeel:Math.sqrt(e)}}export{n as i,i as n,r,t};
